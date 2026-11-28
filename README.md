@@ -17,11 +17,7 @@
 ---
 
 ### Featured Projects
-
-- **ProspectAI – Conversational Intelligence for Sales CRM**
 - **Credit Card Fraud Detection using Machine Learning**
-- **Pneumonia Detection using Deep Learning**
-- **Road Accident Analysis Dashboard**
 
 ---
 
